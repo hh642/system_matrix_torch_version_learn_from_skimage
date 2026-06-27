@@ -1,0 +1,2 @@
+# system_matrix_torch_version_learn_from_skimage
+因为torch-radon库条件比较苛刻（需要linux和cuda），并且精度仅有float32，所以利用skimage里面的transform的radon和iradon变换实现了一个torch版本，支持(B,C,H,W)张量输入，支持GPU加速，完全向量化
